@@ -8,8 +8,9 @@
 
 ## 2. Can I import an existing local Package to Stability Matrix?
 - Yes, if you have a standard install of our supported packages (main package folder should contain a "venv") you can move the package folder under `(Data)/Packages` where `(Data)` is your selected Data folder. After that navigate to the Package page and it should show as an "Unknown Package"
+> ℹ️ **Note** - The import will move existing model files into the shared model folder in `(Data)/Models`, it may take a few minutes depending on disk speed. If there are conflicts with existing files the import may fail, if this is the case please remove existing model files before importing then manually move to the shared folder as required.  
 
-![image](https://github.com/LykosAI/StabilityMatrix/assets/13956642/d00e7a23-7cf4-4b91-847d-b001579aad3b)
+<img width="277" alt="image" src="https://github.com/LykosAI/StabilityMatrix/assets/13956642/d00e7a23-7cf4-4b91-847d-b001579aad3b">
 
 Next, follow the prompt to select the type and version of the package. If you're not sure about the version, you can select the latest.
 
