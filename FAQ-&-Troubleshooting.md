@@ -6,6 +6,15 @@
   - In selected directory mode, move the app and the Data Directory separately. When you start the app for the first time after moving, it will prompt you to select a Data Directory again - select the destination where you moved the new Data Directory and it will be recognized.
 > The Data Directory holds platform-specific assets and should not be moved to another Operating System type (i.e. Windows -> Linux)
 
+## 2. Can I import an existing local Package to Stability Matrix?
+- Yes, if you have a standard install of our supported packages (main package folder should contain a "venv") you can move the package folder under `(Data)/Packages` where `(Data)` is your selected Data folder. After that navigate to the Package page and it should show as an "Unknown Package"
+
+![image](https://github.com/LykosAI/StabilityMatrix/assets/13956642/d00e7a23-7cf4-4b91-847d-b001579aad3b)
+
+Next, follow the prompt to select the type and version of the package. If you're not sure about the version, you can select the latest.
+
+<img width="277" alt="image" src="https://github.com/LykosAI/StabilityMatrix/assets/13956642/1d087fb4-61b5-4ba6-9126-8002173fb05f">
+
 # Troubleshooting
 
 ## 1. The app starts but is not visible / appears to be off-screen
