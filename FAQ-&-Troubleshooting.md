@@ -23,3 +23,29 @@ Next, follow the prompt to select the type and version of the package. If you're
 bounds. 
 
 To fix this start the app once with the launch argument `--reset-window-position`
+
+## 2. Stability Matrix keeps overwriting my changes to ComfyUI's `extra_model_paths.yaml` file!
+When Model Sharing is set to "Config" for ComfyUI, we always update the `stability_matrix` section with links to our model folders. If you want to add your own, you'll need to add your extra paths outside of the `stability_matrix` section. For example, a new category named `foobar`:
+
+```
+foobar:
+  checkpoints: C:\My\path\to\checkpoints
+  ... etc ...
+stability_matrix:
+  checkpoints: G:\SMData\Data\Data\Models\StableDiffusion
+  vae: G:\SMData\Data\Data\Models\VAE
+  loras: >-
+    G:\SMData\Data\Data\Models\Lora
+
+    G:\SMData\Data\Data\Models\LyCORIS
+  upscale_models: >-
+    G:\SMData\Data\Data\Models\ESRGAN
+
+    G:\SMData\Data\Data\Models\RealESRGAN
+
+    G:\SMData\Data\Data\Models\SwinIR
+  embeddings: G:\SMData\Data\Data\Models\TextualInversion
+... etc ...
+```
+
+Please check the [ComfyUI example file](https://github.com/comfyanonymous/ComfyUI/blob/master/extra_model_paths.yaml.example) for more details.
