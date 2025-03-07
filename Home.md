@@ -1,3 +1,4 @@
 ## Welcome to the StabilityMatrix wiki
 
-This mainly documents internal features for packages and console interop.
+- [FAQs & Troubleshooting](https://github.com/LykosAI/StabilityMatrix/wiki/FAQ-&-Troubleshooting)
+- Inference Guides
