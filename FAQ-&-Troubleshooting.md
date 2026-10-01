@@ -1,3 +1,7 @@
+> **Current documentation:** Start with [Common Issues](https://docs.lykos.ai/stability-matrix/troubleshooting/common-issues.html) in the [official docs](https://docs.lykos.ai). For relocating your library, see [Data Directory](https://docs.lykos.ai/stability-matrix/getting-started/data-directory.html); for ComfyUI model paths, see [Shared Folders](https://docs.lykos.ai/stability-matrix/advanced/shared-folders.html).
+>
+> This legacy page is retained for additional details. The existing-package import procedure, off-screen window reset, and custom `extra_model_paths.yaml` example below do not yet have direct replacements in those docs.
+
 # FAQ
 
 ## 1. Can I move Stability Matrix to another drive or computer?

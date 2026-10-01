@@ -1,3 +1,7 @@
+> **Current documentation:** See the [Inference overview](https://docs.lykos.ai/stability-matrix/inference/overview.html) and [Text to Image walkthrough](https://docs.lykos.ai/stability-matrix/inference/text-to-image.html) in the [official docs](https://docs.lykos.ai).
+>
+> This legacy guide and its screenshots are retained for reference. Detailed model-loader choices and advanced add-ons such as ControlNet, FreeU, HiRes Fix, and FaceDetailer are not fully covered by those pages yet; consult the [docs index](https://docs.lykos.ai/stability-matrix/) for available and planned topics.
+
 # Using Inference in Stability Matrix
 
 The **Inference** tab in Stability Matrix lets you easily generate images or videos with a straightforward interface powered by ComfyUI for optimal performance.
